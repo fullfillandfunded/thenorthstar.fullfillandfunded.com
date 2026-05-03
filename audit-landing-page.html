@@ -1,0 +1,533 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>The North Star Audit — A free clarity exercise for high earners | Dr. Maryam Sheikh, MD</title>
+<meta name="description" content="A free 30-minute clarity exercise for high earners. Name the life you actually want, translate it into a real number, and see the gap honestly. By Dr. Maryam Sheikh, MD.">
+
+<!-- Open Graph / social sharing -->
+<meta property="og:type" content="website">
+<meta property="og:url" content="https://maryam-sheikh.com/audit">
+<meta property="og:title" content="The North Star Audit — A free clarity exercise for high earners">
+<meta property="og:description" content="About thirty minutes, a pen, and the question most of us never sit with: what is all of this actually for?">
+<meta name="twitter:card" content="summary_large_image">
+
+<!--
+  =====================================================================
+  HOW TO USE THIS PAGE
+  =====================================================================
+  This is a self-contained landing page (HTML + CSS, no external deps
+  except a web font). Three deployment options:
+
+  1) STANDALONE PAGE — upload this .html file to your hosting provider
+     so it lives at maryam-sheikh.com/audit/index.html.
+
+  2) WORDPRESS — paste the full HTML into a "Custom HTML" block on a
+     new page, or save as a custom page template.
+
+  3) SQUARESPACE / WIX — copy the contents of <body> into a
+     "Code Block" on a new page. The <style> block can go in site-wide
+     custom CSS or stay inline.
+
+  =====================================================================
+  EMAIL FORM SETUP — REQUIRED BEFORE GOING LIVE
+  =====================================================================
+  Search this file for "TODO:" — there are three spots to update:
+
+    1) <form action="..."> — point this at your email provider's form
+       endpoint (ConvertKit, Mailchimp, Flodesk, Beehiiv, etc.)
+
+    2) Hidden field for your form/list ID — most providers need one
+
+    3) The "thank you" redirect URL after submission
+
+  Most providers (ConvertKit, Mailchimp) give you the action URL and
+  hidden fields when you create a form. The input names below
+  (first_name, email_address) match ConvertKit's defaults; rename
+  per your provider's docs.
+  =====================================================================
+-->
+
+<style>
+  :root {
+    --forest: #1B4332;
+    --pine:   #2D5F4A;
+    --gold:   #B8860B;
+    --gold-2: #D4A22E;
+    --cream:  #FAF6EB;
+    --tan:    #EFE7D2;
+    --body:   #2C2C2C;
+    --muted:  #5C5C5C;
+    --rule:   #D9D2BB;
+  }
+
+  * { box-sizing: border-box; }
+  html { scroll-behavior: smooth; }
+  body {
+    margin: 0;
+    font-family: "Calibri", "Segoe UI", -apple-system, BlinkMacSystemFont, "Helvetica Neue", Arial, sans-serif;
+    color: var(--body);
+    background: #fff;
+    line-height: 1.55;
+    font-size: 17px;
+    -webkit-font-smoothing: antialiased;
+    -moz-osx-font-smoothing: grayscale;
+  }
+
+  /* ---------- Top brand bar ---------- */
+  .top-bar {
+    height: 8px;
+    background: var(--gold);
+  }
+
+  /* ---------- Containers ---------- */
+  .wrap {
+    max-width: 920px;
+    margin: 0 auto;
+    padding: 0 28px;
+  }
+
+  /* ---------- Hero ---------- */
+  .hero {
+    background: var(--forest);
+    color: var(--cream);
+    padding: 88px 0 96px;
+  }
+  .hero .kicker {
+    color: var(--gold-2);
+    font-weight: 700;
+    font-size: 12px;
+    letter-spacing: 0.28em;
+    text-transform: uppercase;
+    margin-bottom: 22px;
+  }
+  .hero h1 {
+    font-size: 64px;
+    line-height: 1.05;
+    margin: 0 0 24px;
+    font-weight: 700;
+    letter-spacing: -0.01em;
+  }
+  .hero .gold-rule {
+    width: 90px;
+    height: 3px;
+    background: var(--gold);
+    margin: 0 0 28px;
+    border-radius: 2px;
+  }
+  .hero p.lede {
+    font-size: 21px;
+    line-height: 1.5;
+    color: var(--cream);
+    opacity: 0.94;
+    max-width: 680px;
+    margin: 0 0 38px;
+    font-style: italic;
+  }
+  .hero .cta-row {
+    display: flex;
+    gap: 16px;
+    flex-wrap: wrap;
+    align-items: center;
+  }
+  .btn {
+    display: inline-block;
+    padding: 16px 32px;
+    background: var(--gold);
+    color: #1B1B1B;
+    font-weight: 700;
+    font-size: 16px;
+    letter-spacing: 0.02em;
+    text-decoration: none;
+    border-radius: 4px;
+    border: none;
+    cursor: pointer;
+    transition: transform 0.15s ease, background 0.15s ease;
+  }
+  .btn:hover, .btn:focus {
+    background: var(--gold-2);
+    transform: translateY(-1px);
+  }
+  .btn-ghost {
+    background: transparent;
+    color: var(--cream);
+    border: 1.5px solid rgba(250,246,235,0.35);
+  }
+  .btn-ghost:hover { background: rgba(250,246,235,0.06); transform: translateY(-1px); }
+
+  /* ---------- Generic section ---------- */
+  section.block { padding: 80px 0; }
+  section.block + section.block { border-top: 1px solid var(--rule); }
+
+  .label {
+    color: var(--gold);
+    font-weight: 700;
+    font-size: 12px;
+    letter-spacing: 0.24em;
+    text-transform: uppercase;
+    margin: 0 0 14px;
+  }
+  h2 {
+    color: var(--forest);
+    font-size: 36px;
+    line-height: 1.15;
+    margin: 0 0 18px;
+    font-weight: 700;
+    letter-spacing: -0.005em;
+  }
+  h3 {
+    color: var(--forest);
+    font-size: 20px;
+    margin: 0 0 8px;
+    font-weight: 700;
+  }
+  p { margin: 0 0 16px; }
+  .mute { color: var(--muted); }
+  .em { color: var(--forest); font-weight: 700; }
+
+  /* ---------- What's Inside ---------- */
+  .three-up {
+    display: grid;
+    grid-template-columns: repeat(3, 1fr);
+    gap: 28px;
+    margin-top: 36px;
+  }
+  .card {
+    background: var(--cream);
+    border-left: 4px solid var(--gold);
+    padding: 28px 26px;
+    border-radius: 2px;
+  }
+  .card .num {
+    color: var(--gold);
+    font-weight: 700;
+    font-size: 12px;
+    letter-spacing: 0.22em;
+    text-transform: uppercase;
+    margin-bottom: 10px;
+  }
+  .card h3 { margin-bottom: 10px; }
+  .card p { font-size: 15.5px; color: var(--body); margin: 0; }
+
+  /* ---------- About / Bio ---------- */
+  .bio {
+    display: grid;
+    grid-template-columns: 1fr 2.2fr;
+    gap: 44px;
+    align-items: center;
+  }
+  .bio .photo {
+    width: 100%;
+    aspect-ratio: 1 / 1;
+    background: var(--forest);
+    border-radius: 6px;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    color: var(--cream);
+    font-size: 80px;
+    font-weight: 700;
+    letter-spacing: -0.02em;
+    /* TODO: replace this monogram block with your photo:
+       background: url('/your-photo.jpg') center/cover no-repeat;
+       and remove the inner content. */
+  }
+  .bio p { font-size: 17px; }
+  .bio .signoff {
+    color: var(--muted);
+    font-style: italic;
+    font-size: 15px;
+  }
+
+  /* ---------- Pull quote ---------- */
+  .pull {
+    background: var(--cream);
+    border-left: 4px solid var(--gold);
+    padding: 32px 36px;
+    margin: 40px 0;
+    font-size: 22px;
+    line-height: 1.45;
+    color: var(--forest);
+    font-style: italic;
+    font-weight: 600;
+  }
+
+  /* ---------- Form section ---------- */
+  .form-block {
+    background: var(--cream);
+  }
+  .form-card {
+    max-width: 620px;
+    margin: 0 auto;
+    text-align: center;
+  }
+  .form-card .label { justify-content: center; }
+  .form-card h2 { margin-bottom: 14px; }
+  .form-card p.intro { color: var(--muted); margin-bottom: 32px; }
+
+  form {
+    display: grid;
+    gap: 14px;
+    text-align: left;
+  }
+  label {
+    display: block;
+    font-size: 13px;
+    font-weight: 700;
+    color: var(--forest);
+    margin-bottom: 6px;
+    letter-spacing: 0.04em;
+  }
+  input[type="text"],
+  input[type="email"] {
+    width: 100%;
+    padding: 14px 16px;
+    font-size: 16px;
+    border: 1.5px solid var(--rule);
+    border-radius: 4px;
+    background: #fff;
+    color: var(--body);
+    font-family: inherit;
+    transition: border-color 0.15s ease, box-shadow 0.15s ease;
+  }
+  input:focus {
+    outline: none;
+    border-color: var(--gold);
+    box-shadow: 0 0 0 3px rgba(184,134,11,0.18);
+  }
+  .form-submit {
+    margin-top: 6px;
+    padding: 16px 24px;
+    width: 100%;
+    background: var(--forest);
+    color: var(--cream);
+    border: none;
+    font-size: 16px;
+    font-weight: 700;
+    letter-spacing: 0.02em;
+    border-radius: 4px;
+    cursor: pointer;
+    transition: background 0.15s ease, transform 0.15s ease;
+  }
+  .form-submit:hover { background: var(--pine); transform: translateY(-1px); }
+  .privacy {
+    text-align: center;
+    color: var(--muted);
+    font-size: 13px;
+    margin-top: 18px;
+  }
+
+  /* ---------- Footer ---------- */
+  footer {
+    background: var(--forest);
+    color: var(--cream);
+    padding: 36px 0 30px;
+    text-align: center;
+    font-size: 14px;
+  }
+  footer a { color: var(--gold-2); text-decoration: none; font-weight: 700; }
+  footer a:hover { text-decoration: underline; }
+  footer .small { opacity: 0.65; font-size: 12px; margin-top: 8px; }
+
+  /* ---------- Responsive ---------- */
+  @media (max-width: 720px) {
+    .hero { padding: 64px 0 72px; }
+    .hero h1 { font-size: 44px; }
+    .hero p.lede { font-size: 18px; }
+    h2 { font-size: 28px; }
+    section.block { padding: 56px 0; }
+    .three-up { grid-template-columns: 1fr; gap: 16px; }
+    .bio { grid-template-columns: 1fr; gap: 28px; }
+    .bio .photo { max-width: 240px; margin: 0 auto; font-size: 64px; }
+    .pull { font-size: 18px; padding: 24px 24px; }
+  }
+</style>
+</head>
+<body>
+
+<div class="top-bar"></div>
+
+<!-- ============================================================ -->
+<!-- HERO                                                          -->
+<!-- ============================================================ -->
+<header class="hero">
+  <div class="wrap">
+    <div class="kicker">A free guided clarity exercise</div>
+    <h1>The North Star<br>Audit</h1>
+    <div class="gold-rule"></div>
+    <p class="lede">
+      About thirty minutes, a pen, and the question most of us never sit with: what is all of this actually for?
+    </p>
+    <div class="cta-row">
+      <a href="#get-it" class="btn">Get the audit</a>
+      <a href="#whats-inside" class="btn btn-ghost">See what&rsquo;s inside</a>
+    </div>
+  </div>
+</header>
+
+<!-- ============================================================ -->
+<!-- OPENING / WHO IT'S FOR                                        -->
+<!-- ============================================================ -->
+<section class="block">
+  <div class="wrap">
+    <p style="font-size: 19px;">
+      You earn well. You&rsquo;re competent. By any reasonable measure, you&rsquo;re succeeding at the thing you set out to do.
+      And still, most of the high earners I work with carry a quieter question around with them. It usually shows up around 11&nbsp;p.m. on a Sunday.
+    </p>
+    <p style="font-size: 19px;">
+      <span class="em">The missing piece is almost never strategy. It&rsquo;s clarity.</span>
+      Before any account gets opened or any spreadsheet gets built, you have to know what the money is supposed to be for.
+    </p>
+    <p style="font-size: 19px;">
+      That&rsquo;s what this audit is. Six pages. Three parts. About thirty minutes of honest work.
+    </p>
+  </div>
+</section>
+
+<!-- ============================================================ -->
+<!-- WHAT'S INSIDE                                                  -->
+<!-- ============================================================ -->
+<section class="block" id="whats-inside" style="background: #fff;">
+  <div class="wrap">
+    <div class="label">What&rsquo;s inside</div>
+    <h2>Three parts. One pen. Thirty minutes.</h2>
+    <p style="max-width: 720px;">
+      The audit walks you through the same Clarity work I do with every new Fulfilled &amp; Funded client &mdash; before we touch a single dollar.
+    </p>
+
+    <div class="three-up">
+      <div class="card">
+        <div class="num">Part&nbsp;I</div>
+        <h3>The Freedom Life</h3>
+        <p>Five visioning prompts that turn vague answers like &ldquo;freedom&rdquo; or &ldquo;balance&rdquo; into a specific, photographable Tuesday morning five years from now.</p>
+      </div>
+      <div class="card">
+        <div class="num">Part&nbsp;II</div>
+        <h3>The Freedom Number</h3>
+        <p>A real worksheet. You put a real number on the life you just described &mdash; and learn the rule of thumb that turns that number into a Freedom Fund target.</p>
+      </div>
+      <div class="card">
+        <div class="num">Part&nbsp;III</div>
+        <h3>The Gap</h3>
+        <p>An honest inventory of the time, money, and identity drag between you and the life you want &mdash; and the single biggest reason you&rsquo;re not already living it.</p>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- ============================================================ -->
+<!-- ABOUT MARYAM                                                   -->
+<!-- ============================================================ -->
+<section class="block" style="background: var(--cream);">
+  <div class="wrap">
+    <div class="label">About</div>
+    <h2>Hi, I&rsquo;m Maryam.</h2>
+
+    <div class="bio">
+      <div class="photo" aria-label="Photo of Dr. Maryam Sheikh">MS</div>
+      <div>
+        <p>
+          I&rsquo;m a board-certified internal medicine physician and the founder of Fulfilled &amp; Funded.
+          I built my own path to financial sovereignty while practicing medicine, and I now help other high
+          earners do the same &mdash; without quitting the careers they actually love.
+        </p>
+        <p>
+          I started this work because I kept meeting smart, accomplished, financially literate people
+          who had every account opened, every benefit maxed, every spreadsheet filled in. And still felt like the money
+          was running them rather than the other way around.
+        </p>
+        <p class="signoff">&mdash; Dr. Maryam Sheikh, MD</p>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- ============================================================ -->
+<!-- PULL QUOTE                                                     -->
+<!-- ============================================================ -->
+<section class="block" style="padding: 60px 0;">
+  <div class="wrap">
+    <div class="pull">
+      &ldquo;Most plans don&rsquo;t fail because the math is wrong. They fail because the diagnosis is vague. The audit is here to fix that.&rdquo;
+    </div>
+  </div>
+</section>
+
+<!-- ============================================================ -->
+<!-- EMAIL OPT-IN FORM                                              -->
+<!-- ============================================================ -->
+<section class="block form-block" id="get-it">
+  <div class="wrap">
+    <div class="form-card">
+      <div class="label">Send me the audit</div>
+      <h2>Get clarity in thirty minutes.</h2>
+      <p class="intro">
+        Drop your name and email below. I&rsquo;ll send the audit straight to your inbox.
+      </p>
+
+      <!--
+        TODO: REPLACE THE form action URL with your email provider's
+        form endpoint. Examples:
+
+        ConvertKit:
+          action="https://app.convertkit.com/forms/XXXXXXX/subscriptions"
+
+        Mailchimp:
+          action="https://YOUR-LIST.us1.list-manage.com/subscribe/post?u=XXX&amp;id=YYY"
+
+        Flodesk:
+          action="https://app.flodesk.com/api/v1/forms/XXXXXXX/submit"
+
+        Beehiiv:
+          action="https://embeds.beehiiv.com/XXXXXXX/subscribe"
+
+        Google Form (free, no provider needed):
+          action="https://docs.google.com/forms/d/e/XXXXXXXX/formResponse"
+          and rename inputs to entry.XXXX names
+
+        After updating the action, also rename input "name" attributes
+        to match what your provider expects (most use first_name and
+        email_address, which match ConvertKit / Flodesk defaults).
+      -->
+      <form action="REPLACE_WITH_YOUR_FORM_ACTION_URL" method="post" target="_blank">
+        <div>
+          <label for="first_name">First name</label>
+          <input type="text" id="first_name" name="first_name" required autocomplete="given-name">
+        </div>
+        <div>
+          <label for="email_address">Email</label>
+          <input type="email" id="email_address" name="email_address" required autocomplete="email">
+        </div>
+
+        <!-- TODO: most providers need a hidden form ID / list ID:
+        <input type="hidden" name="form_id" value="XXXXXXX">
+        -->
+
+        <button type="submit" class="form-submit">Send me the audit &rarr;</button>
+      </form>
+
+      <p class="privacy">
+        No spam. Unsubscribe whenever. I&rsquo;ll never share your email.
+      </p>
+    </div>
+  </div>
+</section>
+
+<!-- ============================================================ -->
+<!-- FOOTER                                                         -->
+<!-- ============================================================ -->
+<footer>
+  <div class="wrap">
+    Designed by <a href="https://maryam-sheikh.com">Dr. Maryam Sheikh, MD</a> &middot; Founder, Fulfilled &amp; Funded
+    <div class="small">&copy; <span id="year">2026</span> Maryam Sheikh. All rights reserved.</div>
+  </div>
+</footer>
+
+<script>
+  // Auto-update copyright year
+  document.getElementById('year').textContent = new Date().getFullYear();
+</script>
+
+</body>
+</html>
